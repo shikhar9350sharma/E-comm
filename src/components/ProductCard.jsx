@@ -3,7 +3,7 @@ import React from 'react'
 const ProductCard = ({thumbnail, title ,originalPrice, discountPrice, discountPercent }) => {
   return (
     <>
-        <div className='hover:scale-105 transition-all duration-100 hover:cursor-pointer h-60 w-40 md:h-96 md:w-72 border border-gray-100  rounded-lg flex flex-col'>
+        <div className='hover:scale-105 transition-all duration-100 hover:cursor-pointer h-60 w-[155px] md:h-96 md:w-72 border border-gray-100  rounded-lg flex flex-col'>
             <div className='w-full h-40 md:h-48  bg-gray-100 rounded-t-lg p-2'>
                 <img loading='lazy' className='w-full h-full object-contain' src={thumbnail} alt="img" />
             </div>
